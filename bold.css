@@ -430,6 +430,34 @@ a:hover {
     text-align: right;
 }
 
+/* ─── Critical digital reconstructions ─── */
+
+.recon-wip {
+    font-size: 0.4em;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--text-dim);
+    vertical-align: middle;
+}
+
+.recon-intro {
+    font-size: 15px;
+    line-height: 1.65;
+    max-width: 78ch;
+    margin-bottom: 2.5rem;
+}
+
+.recon-intro a,
+.recon-curtains a {
+    border-bottom: 1px solid var(--border);
+}
+
+.recon-curtains {
+    margin-top: 1.25rem;
+    font-size: 12px;
+    color: var(--text-dim);
+}
+
 /* ─── Writing grid ─── */
 
 /* ─── Recent highlights ─── */
