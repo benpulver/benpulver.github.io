@@ -444,7 +444,26 @@ a:hover {
     font-size: 15px;
     line-height: 1.65;
     max-width: 78ch;
+}
+
+.recon-top {
+    display: grid;
+    grid-template-columns: minmax(0, 78ch) auto;
+    gap: 3rem;
+    align-items: center;
     margin-bottom: 2.5rem;
+}
+
+.recon-figure img {
+    display: block;
+    width: 200px;
+    height: auto;
+}
+
+@media (max-width: 760px) {
+    .recon-top { grid-template-columns: 1fr; }
+    .recon-figure { justify-self: center; }
+    .recon-figure img { width: 160px; }
 }
 
 .recon-intro a,
@@ -887,4 +906,12 @@ a:hover {
     line-height: 0;
     margin-left: 0.15em;
     color: var(--text-dim);
+}
+
+.section-head--name-left {
+    grid-template-columns: auto 1fr;
+}
+
+.section-head--name-left .section-meta {
+    text-align: left;
 }
