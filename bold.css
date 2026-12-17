@@ -928,3 +928,11 @@ a:hover {
 .section-head--name-left .section-meta {
     text-align: left;
 }
+
+.project-row--off,
+.project-row--off:hover {
+    opacity: 0.5;
+    cursor: default;
+    padding-left: 0;
+    color: inherit;
+}
